@@ -1,0 +1,159 @@
+{
+  "@@locale": "zh",
+  "@@context": "FoodieConnect 评论模块简体中文本地化",
+  "userComments": "用户评论",
+  "@userComments": {
+    "description": "用户评论标题"
+  },
+  "publishReview": "发布评价",
+  "@publishReview": {
+    "description": "发布评价按钮"
+  },
+  "ratingScore": "评分",
+  "@ratingScore": {
+    "description": "评分标签"
+  },
+  "reviewContent": "评价内容",
+  "@reviewContent": {
+    "description": "评价内容标签"
+  },
+  "shareDiningExperience": "分享你的用餐体验...",
+  "@shareDiningExperience": {
+    "description": "评价内容输入框提示"
+  },
+  "addImages": "添加图片",
+  "@addImages": {
+    "description": "添加图片标题"
+  },
+  "takePhoto": "拍照",
+  "@takePhoto": {
+    "description": "拍照按钮"
+  },
+  "selectFromGallery": "相册",
+  "@selectFromGallery": {
+    "description": "相册按钮"
+  },
+  "selectFromAlbum": "从相册选择",
+  "@selectFromAlbum": {
+    "description": "从相册选择文本"
+  },
+  "addImage": "添加图片",
+  "@addImage": {
+    "description": "添加图片提示"
+  },
+  "publish": "发布",
+  "@publish": {
+    "description": "发布按钮"
+  },
+  "pleaseEnterReviewContent": "请输入评价内容",
+  "@pleaseEnterReviewContent": {
+    "description": "请输入评价内容提示"
+  },
+  "reviewPublished": "评价已发布",
+  "@reviewPublished": {
+    "description": "评价已发布提示"
+  },
+  "publishFailed": "发布失败",
+  "@publishFailed": {
+    "description": "发布失败提示"
+  },
+  "takePhotoFailed": "拍照失败",
+  "@takePhotoFailed": {
+    "description": "拍照失败提示"
+  },
+  "selectImageFailed": "选择图片失败",
+  "@selectImageFailed": {
+    "description": "选择图片失败提示"
+  },
+  "noReviews": "暂无评价",
+  "@noReviews": {
+    "description": "无评价提示"
+  },
+  "userReviews": "用户评价",
+  "@userReviews": {
+    "description": "用户评价标题"
+  },
+  "reviewCount": "{count}条评价",
+  "@reviewCount": {
+    "description": "评价数量",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "loadReviewFail": "获取评论失败：{error}",
+  "@loadReviewFail": {
+    "description": "Error hint when listByRestaurant throws",
+    "placeholders": { "error": { "type": "String" } }
+  },
+  "postReviewFail": "发布评论失败：{error}",
+  "@postReviewFail": {
+    "description": "Error hint when postReview/postWithImages/postWithImageFiles throws",
+    "placeholders": { "error": { "type": "String" } }
+  },
+
+  "dishReviews": "菜品评价",
+  "@dishReviews": {
+     "description": "Dish reviews title"
+   },
+  "reviewDish": "评价菜品 - {itemName}",
+  "@reviewDish": {
+     "description": "Review dish screen title",
+     "placeholders": {
+       "itemName": {
+         "type": "String",
+         "example": "宫保鸡丁"
+       }
+     }
+   },
+  "reviewingDish": "评价菜品: {itemName}",
+  "@reviewingDish": {
+     "description": "Reviewing dish info text",
+     "placeholders": {
+       "itemName": {
+         "type": "String",
+         "example": "宫保鸡丁"
+       }
+     }
+   },
+  "reviewUpdated": "评价已更新",
+  "@reviewUpdated": {
+     "description": "Review update success message"
+   },
+  "parameterError": "参数错误",
+  "@parameterError": {
+     "description": "Parameter error message"
+   },
+  "reviewStaff": "评价服务员 - {staffName}",
+  "@reviewStaff": {
+     "description": "Review staff screen title",
+     "placeholders": {
+       "staffName": {
+         "type": "String",
+         "example": "张三"
+       }
+     }
+   },
+  "reviewingStaff": "评价服务员: {staffName}",
+  "@reviewingStaff": {
+     "description": "Reviewing staff info text",
+     "placeholders": {
+       "staffName": {
+         "type": "String",
+         "example": "张三"
+       }
+     }
+   },
+  "missingStaffId": "缺少服务员ID",
+  "@missingStaffId": {
+     "description": "Missing staff ID error message"
+   },
+  "publishReviewFailed": "评价失败: {error}",
+  "@publishReviewFailed": {
+     "description": "Review publish failed message",
+     "placeholders": {
+       "error": {
+         "type": "String"
+       }
+     }
+   }
+}

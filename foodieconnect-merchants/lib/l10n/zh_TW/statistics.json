@@ -1,0 +1,16 @@
+{
+  "title": "數據統計",
+  "todaySummary": "今日總結",
+  "revenue": "今日收入",
+  "dishAvgRating": "菜品平均評分",
+  "staffAvgRating": "員工平均評分",
+  "monthlySummary": "月度收入",
+  "staffRatings": "員工評分",
+  "highestRated": "最高評分",
+  "lowestRated": "最低評分",
+  "rating": "評分",
+  "noData": "暫無數據",
+  "loading": "加載中...",
+  "loadFailed": "加載失敗",
+  "retry": "重試"
+}

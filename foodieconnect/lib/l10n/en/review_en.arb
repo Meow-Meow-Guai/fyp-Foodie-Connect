@@ -1,0 +1,158 @@
+{
+  "@@locale": "en",
+  "@@context": "FoodieConnect review and user comment localization",
+  "userComments": "User Comments",
+  "@userComments": {
+    "description": "User comments title"
+  },
+  "publishReview": "Publish Review",
+  "@publishReview": {
+    "description": "Publish review button"
+  },
+  "ratingScore": "Rating",
+  "@ratingScore": {
+    "description": "Rating label"
+  },
+  "reviewContent": "Review Content",
+  "@reviewContent": {
+    "description": "Review content label"
+  },
+  "shareDiningExperience": "Share your dining experience...",
+  "@shareDiningExperience": {
+    "description": "Review content input box prompt"
+  },
+  "addImages": "Add Images",
+  "@addImages": {
+    "description": "Add images title"
+  },
+  "takePhoto": "Take Photo",
+  "@takePhoto": {
+    "description": "Take photo button"
+  },
+  "selectFromGallery": "Gallery",
+  "@selectFromGallery": {
+    "description": "Gallery button"
+  },
+  "selectFromAlbum": "Select from Album",
+  "@selectFromAlbum": {
+    "description": "Select from album text"
+  },
+  "addImage": "Add Image",
+  "@addImage": {
+    "description": "Add image prompt"
+  },
+  "publish": "Publish",
+  "@publish": {
+    "description": "Publish button"
+  },
+  "pleaseEnterReviewContent": "Please enter review content",
+  "@pleaseEnterReviewContent": {
+    "description": "Please enter review content prompt"
+  },
+  "reviewPublished": "Review published",
+  "@reviewPublished": {
+    "description": "Review published prompt"
+  },
+  "publishFailed": "Publish failed",
+  "@publishFailed": {
+    "description": "Publish failed prompt"
+  },
+  "takePhotoFailed": "Failed to take photo",
+  "@takePhotoFailed": {
+    "description": "Failed to take photo prompt"
+  },
+  "selectImageFailed": "Failed to select image",
+  "@selectImageFailed": {
+    "description": "Failed to select image prompt"
+  },
+  "noReviews": "No reviews yet",
+  "@noReviews": {
+    "description": "No reviews prompt"
+  },
+  "userReviews": "User Reviews",
+  "@userReviews": {
+    "description": "User reviews title"
+  },
+  "reviewCount": "{count} reviews",
+  "@reviewCount": {
+    "description": "Review count",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "loadReviewFail": "Failed to load reviews: {error}",
+  "@loadReviewFail": {
+    "description": "Error hint when listByRestaurant throws",
+    "placeholders": { "error": { "type": "String" } }
+  },
+  "postReviewFail": "Failed to post review: {error}",
+  "@postReviewFail": {
+    "description": "Error hint when postReview/postWithImages/postWithImageFiles throws",
+    "placeholders": { "error": { "type": "String" } }
+  },
+"dishReviews": "Dish Reviews",
+"@dishReviews": {
+  "description": "Dish reviews title"
+},
+"reviewDish": "Review Dish - {itemName}",
+"@reviewDish": {
+  "description": "Review dish screen title",
+  "placeholders": {
+    "itemName": {
+      "type": "String",
+      "example": "Kung Pao Chicken"
+    }
+  }
+},
+"reviewingDish": "Reviewing Dish: {itemName}",
+"@reviewingDish": {
+  "description": "Reviewing dish info text",
+  "placeholders": {
+    "itemName": {
+      "type": "String",
+      "example": "Kung Pao Chicken"
+    }
+  }
+},
+"reviewUpdated": "Review updated",
+"@reviewUpdated": {
+  "description": "Review update success message"
+},
+"parameterError": "Parameter error",
+"@parameterError": {
+  "description": "Parameter error message"
+},
+"reviewStaff": "Review Staff - {staffName}",
+"@reviewStaff": {
+  "description": "Review staff screen title",
+  "placeholders": {
+    "staffName": {
+      "type": "String",
+      "example": "John"
+    }
+  }
+},
+"reviewingStaff": "Reviewing Staff: {staffName}",
+"@reviewingStaff": {
+  "description": "Reviewing staff info text",
+  "placeholders": {
+    "staffName": {
+      "type": "String",
+      "example": "John"
+    }
+  }
+},
+"missingStaffId": "Missing staff ID",
+"@missingStaffId": {
+  "description": "Missing staff ID error message"
+},
+"publishReviewFailed": "Review failed: {error}",
+"@publishReviewFailed": {
+  "description": "Review publish failed message",
+  "placeholders": {
+    "error": {
+      "type": "String"
+    }
+  }
+}
+}

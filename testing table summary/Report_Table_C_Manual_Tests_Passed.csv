@@ -1,0 +1,21 @@
+﻿TC-ID,App/Role,Preconditions / Test Data,Steps (summary),Expected Result,Actual Result,Result
+C-01,Customer,Backend running; valid test user,Open app→Register→Enter email/password/display name→Submit,Registration succeeds; navigate to login/home; success message shown,Pass,Pass
+C-02,Customer,Existing email in DB,Register with same email again,Registration fails with appropriate error message,Pass,Pass
+C-03,Customer,Valid account,Login→access profile/home,Login succeeds; protected screens accessible,Pass,Pass
+C-04,Customer,Expired or invalid token,"Trigger auth-protected action (e.g., load profile)",App handles invalid token (logout/refresh or error message),Pass,Pass
+C-05,Customer,Restaurants and menus exist,Browse restaurants→open restaurant detail→open menu,Correct restaurant/menu displayed; data consistent,Pass,Pass
+C-06,Customer,Known restaurant keywords,Search with partial match,Results update; relevant items shown,Pass,Pass
+C-07,Customer,Menu item exists,Open menu item→add dish/dish-review→submit,Review saved and appears in review list/overview,Pass,Pass
+C-08,Customer,Another user exists,Attempt to edit/delete someone else review,Unauthorized or permission denied shown,Pass,Pass
+C-09,Customer,Follower/following data seeded,Follow a user→view followers/following/mutual,Following state updates correctly,Pass,Pass
+C-10,Customer,Chat room flow available,Join room via verification code or flow→send message→reopen room,Messages sent/received correctly; no crash,Pass,Pass
+C-11,Customer,Recommendation data available,Open recommendation page,Recommendations display and reason/score consistent,Pass,Pass
+C-12,Merchant,Valid merchant account,Merchant app→login→open merchant dashboard,Merchant role authorized; protected screens accessible,Pass,Pass
+C-13,Merchant,Category not existing,Menu management→create category→save,Category created and visible,Pass,Pass
+C-14,Merchant,Existing category,Update category details→save,Changes persist and list reflects updated name/details,Pass,Pass
+C-15,Merchant,Existing category,Create menu item with required fields→add to category→save,New item appears; detail shows correct fields,Pass,Pass
+C-16,Merchant,Existing menu item,Toggle item status (enable/disable),Status change reflected; UI updates accordingly,Pass,Pass
+C-17,Merchant,Reviews exist for a menu item,Open merchant dish review overview→filter if applicable,Review data displayed correctly,Pass,Pass
+C-18,Merchant,Restaurant exists,Update restaurant profile/status→verify changes,Restaurant details update correctly,Pass,Pass
+C-19,Merchant,Staff tables seeded or editable,Create staff→update status (online/offline)→delete staff,Staff CRUD works; lists update,Pass,Pass
+C-20,System,"Server, MySQL, Redis running",Visit statistics/overview screen with filters/date if available,Statistics returned correctly for chosen filters/date,Pass,Pass

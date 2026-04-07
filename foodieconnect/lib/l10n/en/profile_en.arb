@@ -1,0 +1,192 @@
+{
+  "@@locale": "en",
+  "@@context": "FoodieConnect application English localization - User Profile",
+  "profileTitle": "Profile",
+  "@profileTitle": {
+    "description": "Profile page title"
+  },
+  "otherProfileTitle": "User Profile",
+  "@otherProfileTitle": {
+    "description": "Other user profile page title"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading prompt"
+  },
+  "loadingFailed": "Loading failed",
+  "@loadingFailed": {
+    "description": "Loading failed prompt"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "userNotFound": "User not found",
+  "@userNotFound": {
+    "description": "User not found message"
+  },
+  "unknownUser": "Unknown User",
+  "@unknownUser": {
+    "description": "Unknown user text"
+  },
+  "foodPreferences": "Food Preferences",
+  "@foodPreferences": {
+    "description": "Food preferences title"
+  },
+  "noFoodPreferences": "No food preferences",
+  "@noFoodPreferences": {
+    "description": "No food preferences message"
+  },
+  "personalBio": "Personal Bio",
+  "@personalBio": {
+    "description": "Personal bio title"
+  },
+  "introduceYourself": "Tell us about yourself...",
+  "@introduceYourself": {
+    "description": "Bio input placeholder"
+  },
+  "connect": "Connect",
+  "@connect": {
+    "description": "Connect button text"
+  },
+  "connected": "Connected",
+  "@connected": {
+    "description": "Connected status text"
+  },
+  "saveSuccess": "Saved successfully",
+  "@saveSuccess": {
+    "description": "Save success message"
+  },
+  "saveFailed": "Save failed: {error}",
+  "@saveFailed": {
+    "description": "Save failed message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "description": "Error message"
+      }
+    }
+  },
+  "connectFailed": "Connect failed",
+  "@connectFailed": {
+    "description": "Connect failed message"
+  },
+  "disconnectFailed": "Disconnect failed",
+  "@disconnectFailed": {
+    "description": "Disconnect failed message"
+  },
+  "recommendedRestaurants": "Recommended Restaurants",
+  "@recommendedRestaurants": {
+    "description": "Recommended restaurants title"
+  },
+  "myRecommendedRestaurants": "My Recommended Restaurants",
+  "@myRecommendedRestaurants": {
+    "description": "My recommended restaurants title"
+  },
+  "userRecommendedRestaurants": "User Recommended Restaurants",
+  "@userRecommendedRestaurants": {
+    "description": "User recommended restaurants title"
+  },
+    "updateFailed":"update failed",
+    "@updateFailed": {
+      "description": "Error message shown to user"
+    },
+    "editProfile": "Edit Profile",
+    "@editProfile": {
+      "description": "Edit profile page title"
+    },
+    "email": "Email",
+    "@email": {
+      "description": "Email field label"
+    },
+    "username": "Username",
+    "@username": {
+      "description": "Username field label"
+    },
+    "phone": "Phone",
+    "@phone": {
+      "description": "Phone field label"
+    },
+    "changeAvatar": "Change Avatar",
+    "@changeAvatar": {
+      "description": "Change avatar option title"
+    },
+    "takePhoto": "Take Photo",
+    "@takePhoto": {
+      "description": "Take photo option"
+    },
+    "selectFromGallery": "Select from Gallery",
+    "@selectFromGallery": {
+      "description": "Select from gallery option"
+    },
+    "avatarUpdateSuccess": "Avatar updated successfully",
+    "@avatarUpdateSuccess": {
+      "description": "Avatar update success message"
+    },
+    "avatarUploadFailed": "Avatar upload failed: {error}",
+    "@avatarUploadFailed": {
+      "description": "Avatar upload failed message",
+      "placeholders": {
+        "error": {
+          "type": "String",
+          "description": "Error message"
+        }
+      }
+    },
+    "avatarUpdateFailed": "Avatar update failed: {error}",
+    "@avatarUpdateFailed": {
+      "description": "Avatar update failed message",
+      "placeholders": {
+        "error": {
+          "type": "String",
+          "description": "Error message"
+        }
+      }
+    },
+    "unknownUser": "Unknown User",
+    "@unknownUser": {
+      "description": "Unknown user text"
+    },
+    "personalBio": "Personal Bio",
+    "@personalBio": {
+      "description": "Personal bio title"
+    },
+    "emailCannotBeChanged": "Email address cannot be changed",
+    "@emailCannotBeChanged": {
+      "description": "Email cannot be changed message"
+    },
+    "usernameHint": "Please enter username",
+    "@usernameHint": {
+      "description": "Username input hint"
+    },
+    "phoneHint": "Please enter phone number (optional)",
+    "@phoneHint": {
+      "description": "Phone input hint"
+    },
+    "saving": "Saving...",
+    "@saving": {
+      "description": "Saving message"
+    },
+    "deleteRecommendationSuccess": "Recommendation deleted",
+    "@deleteRecommendationSuccess": {
+      "description": "Delete recommendation success message"
+    },
+    "deleteRecommendationFailed": "Failed to delete recommendation: {error}",
+    "@deleteRecommendationFailed": {
+      "description": "Delete recommendation failed message",
+      "placeholders": {
+        "error": {
+          "type": "String",
+          "description": "Error message"
+        }
+      }
+    }
+}

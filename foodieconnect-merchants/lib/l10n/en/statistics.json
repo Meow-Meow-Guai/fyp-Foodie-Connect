@@ -1,0 +1,16 @@
+{
+  "title": "Statistics",
+  "todaySummary": "Today's Summary",
+  "revenue": "Today's Revenue",
+  "dishAvgRating": "Avg Dish Rating",
+  "staffAvgRating": "Avg Staff Rating",
+  "monthlySummary": "Monthly Revenue",
+  "staffRatings": "Staff Ratings",
+  "highestRated": "Highest Rated",
+  "lowestRated": "Lowest Rated",
+  "rating": "Rating",
+  "noData": "No Data",
+  "loading": "Loading...",
+  "loadFailed": "Load Failed",
+  "retry": "Retry"
+}

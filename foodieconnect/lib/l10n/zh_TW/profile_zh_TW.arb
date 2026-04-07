@@ -1,0 +1,184 @@
+{
+  "@@locale": "zh_TW",
+  "@@context": "FoodieConnect應用繁體中文本地化 - 用戶個人中心",
+  "profileTitle": "個人主頁",
+  "@profileTitle": {
+    "description": "個人主頁標題"
+  },
+  "otherProfileTitle": "用戶主頁",
+  "@otherProfileTitle": {
+    "description": "其他用戶主頁標題"
+  },
+  "edit": "編輯",
+  "@edit": {
+    "description": "編輯按鈕文本"
+  },
+  "save": "保存",
+  "@save": {
+    "description": "保存按鈕文本"
+  },
+  "loading": "載入中...",
+  "@loading": {
+    "description": "載入中提示"
+  },
+  "loadingFailed": "載入失敗",
+  "@loadingFailed": {
+    "description": "載入失敗提示"
+  },
+  "retry": "重試",
+  "@retry": {
+    "description": "重試按鈕文本"
+  },
+  "userNotFound": "用戶不存在",
+  "@userNotFound": {
+    "description": "用戶不存在提示"
+  },
+  "unknownUser": "未知用戶",
+  "@unknownUser": {
+    "description": "未知用戶文本"
+  },
+  "foodPreferences": "喜好食物",
+  "@foodPreferences": {
+    "description": "喜好食物標題"
+  },
+  "noFoodPreferences": "暫無喜好食物資訊",
+  "@noFoodPreferences": {
+    "description": "無喜好食物資訊提示"
+  },
+  "personalBio": "個人簡介",
+  "@personalBio": {
+    "description": "個人簡介標題"
+  },
+  "introduceYourself": "介紹一下自己...",
+  "@introduceYourself": {
+    "description": "個人簡介輸入提示"
+  },
+  "connect": "Connect",
+  "@connect": {
+    "description": "連接按鈕文本"
+  },
+  "connected": "已連接",
+  "@connected": {
+    "description": "已連接狀態文本"
+  },
+  "saveSuccess": "保存成功",
+  "@saveSuccess": {
+    "description": "保存成功提示"
+  },
+  "saveFailed": "保存失敗: {error}",
+  "@saveFailed": {
+    "description": "保存失敗提示",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "description": "錯誤資訊"
+      }
+    }
+  },
+  "connectFailed": "連接失敗",
+  "@connectFailed": {
+    "description": "連接失敗提示"
+  },
+  "disconnectFailed": "斷開連接失敗",
+  "@disconnectFailed": {
+    "description": "斷開連接失敗提示"
+  },
+  "recommendedRestaurants": "推薦餐廳",
+  "@recommendedRestaurants": {
+    "description": "推薦餐廳標題"
+  },
+  "myRecommendedRestaurants": "我的推薦餐廳",
+  "@myRecommendedRestaurants": {
+    "description": "我的推薦餐廳標題"
+  },
+  "userRecommendedRestaurants": "用戶推薦餐廳",
+  "@userRecommendedRestaurants": {
+    "description": "用戶推薦餐廳標題"
+  },
+      "updateFailed":"更新失敗",
+      "@updateFailed": {
+        "description": "Prefix when update throws"
+      },
+      "editProfile": "編輯個人資料",
+      "@editProfile": {
+        "description": "編輯個人資料頁面標題"
+      },
+      "email": "郵箱",
+      "@email": {
+        "description": "郵箱字段標籤"
+      },
+      "username": "用戶名",
+      "@username": {
+        "description": "用戶名字段標籤"
+      },
+      "phone": "手機號",
+      "@phone": {
+        "description": "手機號字段標籤"
+      },
+      "changeAvatar": "更改頭像",
+      "@changeAvatar": {
+        "description": "更改頭像選項標題"
+      },
+      "takePhoto": "拍照",
+      "@takePhoto": {
+        "description": "拍照選項"
+      },
+      "selectFromGallery": "從相冊選擇",
+      "@selectFromGallery": {
+        "description": "從相冊選擇選項"
+      },
+      "avatarUpdateSuccess": "頭像更新成功",
+      "@avatarUpdateSuccess": {
+        "description": "頭像更新成功提示"
+      },
+      "avatarUploadFailed": "頭像上傳失敗: {error}",
+      "@avatarUploadFailed": {
+        "description": "頭像上傳失敗提示",
+        "placeholders": {
+          "error": {
+            "type": "String",
+            "description": "錯誤信息"
+          }
+        }
+      },
+      "avatarUpdateFailed": "頭像更新失敗: {error}",
+      "@avatarUpdateFailed": {
+        "description": "頭像更新失敗提示",
+        "placeholders": {
+          "error": {
+            "type": "String",
+            "description": "錯誤信息"
+          }
+        }
+      },
+      "emailCannotBeChanged": "郵箱地址不可修改",
+      "@emailCannotBeChanged": {
+        "description": "郵箱不可修改提示"
+      },
+      "usernameHint": "請輸入用戶名",
+      "@usernameHint": {
+        "description": "用戶名輸入提示"
+      },
+      "phoneHint": "請輸入手機號碼（可選）",
+      "@phoneHint": {
+        "description": "手機號輸入提示"
+      },
+      "saving": "儲存中...",
+      "@saving": {
+        "description": "儲存中提示"
+      },
+      "deleteRecommendationSuccess": "推薦已刪除",
+      "@deleteRecommendationSuccess": {
+        "description": "刪除推薦成功提示"
+      },
+      "deleteRecommendationFailed": "刪除推薦失敗: {error}",
+      "@deleteRecommendationFailed": {
+        "description": "刪除推薦失敗提示",
+        "placeholders": {
+          "error": {
+            "type": "String",
+            "description": "錯誤信息"
+          }
+        }
+      }
+  }
